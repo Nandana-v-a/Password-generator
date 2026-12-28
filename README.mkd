@@ -1,0 +1,61 @@
+# Password Generator
+
+> Clean, zero-dependency client-side password generator with customizable length, character-set controls, and one-click clipboard copy.
+
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
+---
+
+## Overview
+
+**Password Generator** is a fast, browser-based utility for creating random passwords on demand. Everything runs locally in the browser with no backend calls or external runtime dependencies.
+
+---
+
+## Key Features
+
+- **Adjustable Length Slider** — Generate passwords anywhere from **1 to 30 characters** with live length readout.
+- **Granular Character-Set Toggles** — Independently enable or disable:
+  - Lowercase letters (`a–z`)
+  - Uppercase letters (`A–Z`)
+  - Numbers (`0–9`)
+  - Special characters (`~!@#$%^&*`)
+- **One-Click Copy to Clipboard** — Uses the Clipboard API (`navigator.clipboard.writeText`) with instant visual confirmation (`content_copy` → `check`).
+- **Instant Feedback** — Button state highlights when a new password is generated.
+
+---
+
+## Project Structure
+
+```text
+Password-generator/
+├── index.html    # Layout, controls, and Material Icons link
+├── index.css     # Responsive card styling
+└── index.js      # Slider binding, password generation, and clipboard copy logic
+```
+
+---
+
+## Usage
+
+```bash
+git clone https://github.com/Nandana-v-a/Password-generator.git
+cd Password-generator
+```
+
+Open `index.html` directly in any modern browser (or serve it with a static server such as `npx serve .` or VS Code Live Server).
+
+---
+
+## Security Note
+
+This utility uses `Math.random()` for lightweight client-side demonstration. For production security tooling, switching to `window.crypto.getRandomValues()` provides cryptographically secure randomness.
+
+---
+
+## Author
+
+**Nandan V A** — Software Engineer · Cybersecurity & AI Builder  
+[Portfolio](https://nandana-v-a.github.io/) · [GitHub](https://github.com/Nandana-v-a) · [LinkedIn](https://www.linkedin.com/in/nandana-v-a-428101231/)
